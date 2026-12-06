@@ -1,0 +1,9 @@
+# Texto sempre com LF, em qualquer computador: assim o app montado de novo sai igual ao do release.
+* text=auto eol=lf
+*.sh text eol=lf
+*.desktop text eol=lf
+# Arquivos só do Windows ficam com CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+# A tela do app fica byte a byte como está (sem trocar fim de linha)
+ui/** -text

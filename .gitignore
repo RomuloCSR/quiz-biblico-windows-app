@@ -1,0 +1,13 @@
+# arquivo pronto e capturas ficam fora do git (o zip vai anexado no release)
+release-1.0/
+*.zip
+# build do Windows
+windows/build/
+build/
+__pycache__/
+*.pyc
+# chaves e segredos nunca entram
+*.pfx
+*.p12
+*.pem
+.env
