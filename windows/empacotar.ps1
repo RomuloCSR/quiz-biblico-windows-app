@@ -1,4 +1,4 @@
-# empacotar.ps1 - gera release-1.0\QuizBiblico-Windows.zip (pasta QuizBiblico com
+# empacotar.ps1 - gera release-1.1\QuizBiblico-Windows.zip (pasta QuizBiblico com
 # QuizBiblico.exe, WebView2Loader.dll, ui\ e LEIA-ME.txt). A pasta ui\ é copiada da raiz
 # do repositório a cada vez (não duplique à mão). Rode antes o compilar.ps1.
 # Uso (na raiz do repositório): powershell -ExecutionPolicy Bypass -File windows\empacotar.ps1 [nome-do-zip]
@@ -8,7 +8,7 @@ $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 $raiz  = (Resolve-Path "..").Path
 $pasta = "build\pacote\QuizBiblico"
-$saida = Join-Path $raiz "release-1.0"
+$saida = Join-Path $raiz "release-1.1"
 $zip   = Join-Path $saida $Nome
 
 Remove-Item -Recurse -Force "build\pacote" -ErrorAction SilentlyContinue
@@ -27,7 +27,7 @@ Se aparecer 'O Windows protegeu o computador':
 clique em 'Mais informações' e depois em 'Executar assim mesmo'.
 
 Base: Bíblia Almeida ARC-1911 · Ver. 11/26
-Projeto aberto: https://github.com/RomuloCSR/quiz-biblico-arc1911
+Projeto aberto: https://github.com/RomuloCSR/quiz-biblico-windows-app
 Doação espontânea para a obra via PIX: 21980934118
 "@
 $leia = $leia -replace "`r`n", "`n"   # sempre o mesmo LEIA-ME.txt, com o script em CRLF ou LF

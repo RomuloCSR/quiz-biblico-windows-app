@@ -15,8 +15,6 @@
   var CHAVE = "quiz-arc1911-progresso-v1";
   var CHAVE_TEMA = "quiz-arc1911-tema";
   var CHAVE_COR = "quiz-arc1911-cor";
-  /* Link de download do "Indicar o app". O repositório ainda não existe: troque aqui quando existir. */
-  var LINK_DOWNLOAD = "https://github.com/RomuloCSR/quiz-biblico-arc1911/releases/latest";
 
   function $(id) { return document.getElementById(id); }
 
@@ -514,8 +512,11 @@
       "Sabedoria e Conhecimento com " + milhar(D.total) + " perguntas dos 66 livros.\n" +
       "Base: Bíblia Almeida ARC-1911 · Ver. 11/26\n" +
       "Grátis, sem anúncios e funciona sem internet.\n\n" +
-      "Baixe aqui: " + LINK_DOWNLOAD + "\n" +
-      "Android: baixe o arquivo .apk e toque para instalar.\n\n" +
+      "Baixe aqui:\n" +
+      "Android (celular): https://github.com/RomuloCSR/quiz-biblico-celular-android-apk\n" +
+      "Windows (computador): https://github.com/RomuloCSR/quiz-biblico-windows-app\n" +
+      "Linux (computador): https://github.com/RomuloCSR/quiz-biblico-aplicativo-linux\n" +
+      "Site: https://www.biblialivre.app.br/quiz-biblico/\n\n" +
       "Doação espontânea para a obra via PIX: 21980934118";
   }
   var tempoAviso = null;
