@@ -67,13 +67,13 @@ powershell -ExecutionPolicy Bypass -File windows\compilar.ps1
 powershell -ExecutionPolicy Bypass -File windows\empacotar.ps1
 ```
 
-O primeiro comando tem que terminar com `RESULTADO: OK, iguais`. O último gera `release-1.0\QuizBiblico-Windows.zip`
+O primeiro comando tem que terminar com `RESULTADO: OK, iguais`. O último gera `release-1.1\QuizBiblico-Windows.zip`
 (fora do git) e mostra o SHA-256.
 
 Testes (com a pasta do zip extraída):
 
 ```
-powershell -ExecutionPolicy Bypass -File windows\capturar-janela.ps1 <caminho>\QuizBiblico.exe release-1.0\_capturas\inicio.png
+powershell -ExecutionPolicy Bypass -File windows\capturar-janela.ps1 <caminho>\QuizBiblico.exe release-1.1\_capturas\inicio.png
 powershell -ExecutionPolicy Bypass -File windows\testar-indicar.ps1 <caminho>\QuizBiblico.exe
 ```
 

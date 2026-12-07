@@ -16,8 +16,8 @@ if (-not $botao) { "BOTAO NAO ACHADO" } else {
   $botao.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke()
   Start-Sleep -Seconds 2
   $txt = Get-Clipboard -Raw
-  if ($txt -like "Quiz B*Passatempo B*releases/latest*21980934118*") { "COPIAR_OK" } else { "COPIAR_FALHOU: [$txt]" }
-  ($txt -split "`n")[0]
+  if ($txt -like "Quiz B*Passatempo B*quiz-biblico-celular-android-apk*quiz-biblico-windows-app*quiz-biblico-aplicativo-linux*biblialivre.app.br/quiz-biblico/*21980934118*") { "COPIAR_OK" } else { "COPIAR_FALHOU: [$txt]" }
+  $txt
 }
 $p.CloseMainWindow() | Out-Null; Start-Sleep -Seconds 2
 if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }

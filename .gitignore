@@ -1,5 +1,6 @@
 # arquivo pronto e capturas ficam fora do git (o zip vai anexado no release)
 release-1.0/
+release-1.1/
 *.zip
 # build do Windows
 windows/build/
